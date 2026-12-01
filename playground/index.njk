@@ -24,12 +24,13 @@ div.prism-live {
 	flex: 1;
 	width: 100%;
 }
-/* Web Awesome colors all textarea text and pads code in pre. Both break the Prism Live overlay. */
+/* Web Awesome colors all textarea text, and pads and scrolls code in pre. This breaks the Prism Live overlay. */
 #editor {
 	color: transparent;
 }
 pre.prism-live > code {
 	padding: 0;
+	overflow: visible;
 }
 </style>
 

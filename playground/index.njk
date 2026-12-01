@@ -19,11 +19,17 @@ main {
 	width: 100%;
 	flex: 1;
 }
-#editor {
+/* Prism Live wraps #editor in this div. Size the div, not #editor. */
+div.prism-live {
 	flex: 1;
 	width: 100%;
-	width: var(--max-page-width);
-	height: 100%;
+}
+/* Web Awesome colors all textarea text and pads code in pre. Both break the Prism Live overlay. */
+#editor {
+	color: transparent;
+}
+pre.prism-live > code {
+	padding: 0;
 }
 </style>
 
